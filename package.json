@@ -6,7 +6,7 @@
   "private": true,
   "author": "Sreyanshu",
   "license": "MIT",
-  "dependencies": { "hono": "^4.4.0" },
+  "dependencies": { "hono": "^5.0.4" },
   "devDependencies": {
     "@types/node": "^26.1.0",
     "typescript": "^7.0.2"
